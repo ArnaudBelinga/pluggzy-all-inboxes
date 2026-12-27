@@ -1,0 +1,14 @@
+{
+  "name": "pluggzy-all-inboxes",
+  "description": "All your messages in one place: 6 skills and the Pluggzy MCP server.",
+  "owner": { "name": "Pluggzy", "url": "https://pluggzy.com" },
+  "plugins": [
+    {
+      "name": "pluggzy-all-inboxes",
+      "source": "./",
+      "description": "See who is waiting, draft the answers, send what you approve.",
+      "category": "productivity",
+      "homepage": "https://pluggzy.com"
+    }
+  ]
+}

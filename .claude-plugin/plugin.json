@@ -1,0 +1,10 @@
+{
+  "name": "pluggzy-all-inboxes",
+  "version": "1.0.0",
+  "description": "6 skills that read your messages on every app, tell you who is still waiting for an answer, and draft the replies in your voice. Nothing is sent until you say yes.",
+  "author": { "name": "Pluggzy", "url": "https://pluggzy.com" },
+  "homepage": "https://pluggzy.com",
+  "repository": "https://github.com/ArnaudBelinga/pluggzy-all-inboxes",
+  "license": "MIT",
+  "keywords": ["inbox", "messages", "whatsapp", "instagram", "linkedin", "gmail", "outlook", "telegram", "customer support", "pluggzy"]
+}
